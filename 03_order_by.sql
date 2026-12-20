@@ -13,13 +13,13 @@
 SELECT name, marks FROM students ORDER marks DESC;
 
 -- 2. List all students alphabetically by name (A to Z)
-SELECT name, city FROM students ORDER BY name DESC;
+SELECT name, city FROM students ORDER BY name ASC;
 
 -- 3. List all students, youngest first
-SELECT name, age FROM students ORDER BY age ASCENDING;
+SELECT name, age FROM students ORDER BY age ASC;
 
 -- 4. List only CSE students, highest marks first
-SELECT name, marks FROM students ORDER BY marks DESC WHERE dept = 'CSE';
+SELECT name, marks FROM students WHERE dept = 'CSE' ORDER BY marks DESC;
 
 -- 5. Sort by department (A to Z), and inside each department by marks (high to low)
-SELECT name, dept, marks FROM students ORDER BY dept ASC marks DESC;
+SELECT name, dept, marks FROM students ORDER BY dept ASC, marks DESC;
