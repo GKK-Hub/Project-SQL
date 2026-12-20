@@ -10,16 +10,16 @@
 -- =====================================================================
 
 -- 1. Show how many students are in each department
-SELECT dept, COUNT(*) AS total FROM students GROUP dept;
+SELECT dept, COUNT(*) AS total FROM students GROUP BY dept;
 
 -- 2. Show the average marks for each city
-SELECT city, AVG(marks AS avg_marks FROM students GROUP BY city;
+SELECT city, AVG(marks) AS avg_marks FROM students GROUP BY city;
 
 -- 3. Show ONLY the department and the highest marks in that department
-SELECT dept, name, MAX(marks) AS top_marks FROM students GROUP BY dept;
+SELECT dept, MAX(marks) AS top_marks FROM students GROUP BY dept;
 
 -- 4. Show total marks for each department, biggest total first
-SELECT dept, SUM(marks) AS total_marks FROM students GROUP BY dept ORDER BY total_marks ASC;
+SELECT dept, SUM(marks) AS total_marks FROM students GROUP BY dept ORDER BY total_marks DESC;
 
 -- 5. Count students in each city, but only count students older than 20
-SELECT city, COUNT(*) AS total FROM students GROUP BY city WHERE age > 20;
+SELECT city, COUNT(*) AS total FROM students GROUP BY city HAVING age > 20;
