@@ -13,13 +13,13 @@
 SELECT * FROM students WHERE city = 'Pune';
 
 -- 2. Show name and marks of students who scored 80 or more
-SELECT name, marks FROM students WHERE marks >=80;
+SELECT name, marks FROM students WHERE marks >= 80;
 
 -- 3. Show students whose name STARTS with the letter A
-SELECT name FROM students WHERE name LIKE 'A%';
+SELECT name FROM students WHERE name LIKE 'A';
 
 -- 4. Show students whose name ENDS with the letter a
-SELECT name FROM students WHERE name LIKE '%a';
+SELECT name FROM students WHERE name LIKE '%a%';
 
 -- 5. Show CSE students who live in Delhi
-SELECT name, dept, city FROM students WHERE dept = 'CSE' AND city ='Delhi';
+SELECT name, dept, city FROM students WHERE dept = 'CSE' city = 'Delhi';
